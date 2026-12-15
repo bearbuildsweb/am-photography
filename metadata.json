@@ -1,0 +1,6 @@
+{
+  "name": "Scheduled Maintenance",
+  "description": "A focused single-page maintenance notice with an animated studio workshop scene in obsidian black, crisp white, and vibrant orange.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
